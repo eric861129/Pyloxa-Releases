@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-12-01",
   "clis": {
     "claude-code": {
-      "latest": "2.1.332",
+      "latest": "2.1.333",
       "verified": [
         "2.1.316",
         "2.1.317",
@@ -58,7 +58,7 @@
     },
     "node": {
       "download": "https://nodejs.org/",
-      "latest": "26.13.1",
+      "latest": "26.14.0",
       "minimum": "22.0.0"
     }
   },
