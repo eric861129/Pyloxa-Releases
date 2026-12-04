@@ -3,7 +3,7 @@
   "updated": "2026-12-04",
   "clis": {
     "claude-code": {
-      "latest": "2.1.336",
+      "latest": "2.1.337",
       "verified": [
         "2.1.316",
         "2.1.317",
