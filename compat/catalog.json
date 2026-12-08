@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "clis": {
     "claude-code": {
       "latest": "2.1.337",
@@ -34,7 +34,7 @@
       "changelog": "https://github.com/openai/codex/releases"
     },
     "gemini-cli": {
-      "latest": "0.72.0",
+      "latest": "0.72.1",
       "verified": [
         "0.42.0",
         "0.66.0",
