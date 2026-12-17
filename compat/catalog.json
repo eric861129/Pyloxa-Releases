@@ -3,7 +3,7 @@
   "updated": "2026-12-17",
   "clis": {
     "claude-code": {
-      "latest": "2.1.351",
+      "latest": "2.1.352",
       "verified": [
         "2.1.316",
         "2.1.317",
@@ -34,7 +34,7 @@
       "changelog": "https://github.com/openai/codex/releases"
     },
     "gemini-cli": {
-      "latest": "0.74.0",
+      "latest": "0.74.1",
       "verified": [
         "0.42.0",
         "0.66.0",
@@ -58,7 +58,7 @@
     },
     "node": {
       "download": "https://nodejs.org/",
-      "latest": "26.15.0",
+      "latest": "26.15.1",
       "minimum": "20.0.0"
     }
   },
