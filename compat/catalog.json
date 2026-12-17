@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "clis": {
     "claude-code": {
-      "latest": "2.1.350",
+      "latest": "2.1.351",
       "verified": [
         "2.1.316",
         "2.1.317",
